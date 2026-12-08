@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://mark.sylphx.com/api/v1/mark/hero.svg?type=aurora&color=0:0D1117,55:112634,100:134E4A&height=200&width=900&layout=left&animation=ambient&text=Igor%20Zabrodin&desc=Senior%20JS%2FTS%20Game%20Developer%20%C2%B7%20WebGL%20%2F%20PixiJS" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://mark.sylphx.com/api/v1/mark/hero.svg?type=aurora&color=0:0D1117%2C55:112634%2C100:134E4A&height=200&width=900&layout=left&animation=ambient&text=Igor%20Zabrodin&desc=Senior%20JS%2FTS%20Game%20Developer%20%C2%B7%20WebGL%20%2F%20PixiJS" />
   <source media="(prefers-color-scheme: light)" srcset="https://mark.sylphx.com/api/v1/mark/hero.svg?type=waving&theme=paper&height=200&width=900&layout=left&animation=ambient&text=Igor%20Zabrodin&desc=Senior%20JS%2FTS%20Game%20Developer%20%C2%B7%20WebGL%20%2F%20PixiJS" />
-  <img src="https://mark.sylphx.com/api/v1/mark/hero.svg?type=aurora&color=0:0D1117,55:112634,100:134E4A&height=200&width=900&layout=left&animation=ambient&text=Igor%20Zabrodin&desc=Senior%20JS%2FTS%20Game%20Developer%20%C2%B7%20WebGL%20%2F%20PixiJS" width="100%" alt="Igor Zabrodin — Senior JS/TS Game Developer" />
+  <img src="https://mark.sylphx.com/api/v1/mark/hero.svg?type=aurora&color=0:0D1117%2C55:112634%2C100:134E4A&height=200&width=900&layout=left&animation=ambient&text=Igor%20Zabrodin&desc=Senior%20JS%2FTS%20Game%20Developer%20%C2%B7%20WebGL%20%2F%20PixiJS" width="100%" alt="Igor Zabrodin — Senior JS/TS Game Developer" />
 </picture>
 
 <p align="center">
@@ -48,9 +48,9 @@ Authors `.studio.json` projects (buses with acyclic sends, banks, leaf sounds, s
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,rust,react,redux,nodejs,vite,vitest,git,githubactions,vscode,linux&theme=dark&perline=12" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,rust,react,redux,nodejs,vite,vitest,git,githubactions,vscode,linux&theme=light&perline=12" />
-    <img src="https://skillicons.dev/icons?i=ts,js,rust,react,redux,nodejs,vite,vitest,git,githubactions,vscode,linux&theme=dark&perline=12" alt="Core languages and tools" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Crust%2Creact%2Credux%2Cnodejs%2Cvite%2Cvitest%2Cgit%2Cgithubactions%2Cvscode%2Clinux&theme=dark&perline=12" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Crust%2Creact%2Credux%2Cnodejs%2Cvite%2Cvitest%2Cgit%2Cgithubactions%2Cvscode%2Clinux&theme=light&perline=12" />
+    <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Crust%2Creact%2Credux%2Cnodejs%2Cvite%2Cvitest%2Cgit%2Cgithubactions%2Cvscode%2Clinux&theme=dark&perline=12" alt="Core languages and tools" />
   </picture>
 </p>
 
