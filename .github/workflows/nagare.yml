@@ -1,0 +1,25 @@
+name: nagare
+on:
+  schedule:
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: monex00/nagare@main
+        with:
+          # Optional fine-grained PAT (read-only Contents) as NAGARE_TOKEN secret to include private activity
+          token: ${{ secrets.NAGARE_TOKEN || github.token }}
+          theme: auto
+          # Uncomment for one current per language instead of one per repository:
+          # group-by: language
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add nagare/nagare.svg
+          git diff --cached --quiet || git commit -m "Redraw nagare"
+          git push
