@@ -34,11 +34,17 @@ Data-driven Web Audio middleware and runtime observability platform in a TypeScr
 
 Pools voices and telemetry into pre-allocated flat arrays with `O(1)` free-list and swap-and-pop cleanup to avoid garbage collection pauses at 60/120 FPS. Provides deterministic voice culling with anti-flutter hysteresis, Total Recall VCA snapshots, `AudioWorklet` lookahead sidechain ducking, an FSM music conductor with beat-quantized smart loops, AOT static graph validation, a live DevTools signal graph inspector, and an MCP telemetry server, verified with Vitest, Stryker mutation testing, and dependency-boundary lint rules.
 
-### SceneGrid Studio (`Private · Milestone 1 MVP · Rust + Slint`)
+### [SceneGrid Studio](https://github.com/rapt0p7/scenegrid-studio)
 
-Companion desktop authoring and export workstation built with Rust and Slint across `studio-core`, `studio-desktop`, and `studio-mcp`.
+<p>
+  <a href="https://github.com/rapt0p7/scenegrid-studio/releases"><img src="https://img.shields.io/github/v/release/rapt0p7/scenegrid-studio?style=flat-square&label=release&color=0f766e&labelColor=1f2328" alt="release" /></a>
+  <a href="https://github.com/rapt0p7/scenegrid-studio"><img src="https://img.shields.io/github/stars/rapt0p7/scenegrid-studio?style=flat-square&label=stars&color=0f766e&labelColor=1f2328" alt="stars" /></a>
+  <a href="https://github.com/rapt0p7/scenegrid-studio/actions/workflows/ci.yml"><img src="https://github.com/rapt0p7/scenegrid-studio/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+</p>
 
-Authors `.studio.json` projects (buses with acyclic sends, banks, leaf sounds, snapshots, events, portable WAV references), validates 8/16/24/32-bit integer PCM assets on disk, previews dry-run export plans, and writes atomic package exports (Combined JSON, Split JSON, or ES/TS barrel) for `@scene-grid/engine`. Desktop UI actions and future MCP tools invoke the same `studio-core` operations.
+Native desktop audio authoring workstation and stdio MCP server for SceneGrid Console (`0.4.0`), built with Rust and Slint across `studio-core`, `studio-desktop`, and `studio-mcp`.
+
+Covers all 9 authoring domains (buses with filters and sidechain; 6 sound kinds including `SmartLoop`, `Layered`, `Switch`, and `Scatterer`; banks; snapshots; 16 event actions; RTPC curves; Music FSM; WAV assets; export) with a Visual Mixer Console, HiDPI RTPC Curve Editor, SmartLoop Region Timeline, Music FSM Node Graph, and local `cpal` auditioning. Shared pure-Rust `studio-core` runs 116 preflight diagnostics, atomic Safe Rename, 62/62 Undo/Redo coverage, deterministic JSON/TS exports, and a 60-tool `studio-mcp` server for byte-identical GUI and AI-agent output, shipping prebuilt binaries for Windows, Linux, and macOS.
 
 ## Activity
 
